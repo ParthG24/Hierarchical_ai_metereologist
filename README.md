@@ -87,3 +87,4 @@ python -m uvicorn app.main:app --reload
 ```
 
 ---
+*Developed for the Hierarchical AI-Meteorologist Pipeline research.*
